@@ -1,1 +1,40 @@
-Welcome to the mbell wiki!
+# Description
+
+MBell est un système de gestion de contenu (CMS - content management system) pour propriétaire de stations météos disposant d'une API au format json, leur permettant de diffuser leurs données météorologiques en temps réel sur leur propre hébergement internet.
+
+
+# Prérequis
+
+* Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2) ou connexion USB (weatherlink v2)
+* Disposer d'un hébergement internet (sinon MBell peut s'installer en local - suivre la procédure d'installation avec localhost)
+* Disposer d'1 base de données sur son hébergement internet (sinon MBell peut s'installer avec une bdd en local - suivre la procédure d'installation avec localhost)
+
+
+# Installation
+
+1. Télécharger MBell sur Github (clic sur le bouton vert "Code" -> "Download ZIP")
+2. Dézipper le fichier mbell-main.zip
+
+NOTE : le dossier "mbell-main" obtenus peut être renommé comme bon vous semble.
+
+
+## Installation sur Internet
+
+3. Avec un logiciel FTP (exemple FileZilla), installer le dossier "mbell-main" sur votre site internet
+4. Aller à l'adresse url de votre site à l'emplacement de mbell : http://www.votre-site.com/mbell-main/
+5. La procédure d'installation se lance automatiquement en vous guidant pas à pas
+
+NOTE 1 : vous pouvez placer le dossier "mbell-main" à n'importe quel endroit de votre site.
+NOTE 2 : les informations de connexions à votre base de données vous sont fournis par votre hébergeur. Il vous sera peut-être nécessaire de créer la base de données (avec PHPMyAdmin) si elle n'existe pas encore (clic sur "Nouvelle base de données"). Dans ce cas vous n'avez qu'à donner un nom de base de donnée et choisissez l'encodage "utf8_general_ci". Enfin préférez MariaDB que MySQL si possible.
+
+
+## Installation en localhost
+
+3. Avec un logiciel de serveur virtuel (Wamp ou EasyPHP) aller à l'emplacement du dossier "mbell-main" sur votre disque dur
+4. La procédure d'installation se lance automatiquement en vous guidant pas à pas
+
+NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = localhost / Utilisateur = root / Pas besoin de mot de passe / Comme pour l'installation Internet, le nom de la base de données doit être créé au préalable avec PHPMyAdmin (même procédure)
+
+
+# Versions (2.0b)
+
