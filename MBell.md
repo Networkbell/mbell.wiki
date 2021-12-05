@@ -25,6 +25,7 @@ NOTE : le dossier "mbell-main" obtenus peut être renommé comme bon vous semble
 5. La procédure d'installation se lance automatiquement en vous guidant pas à pas
 
 NOTE 1 : vous pouvez placer le dossier "mbell-main" à n'importe quel endroit de votre site.
+
 NOTE 2 : les informations de connexions à votre base de données vous sont fournis par votre hébergeur. Il vous sera peut-être nécessaire de créer la base de données (avec PHPMyAdmin) si elle n'existe pas encore (clic sur "Nouvelle base de données"). Dans ce cas vous n'avez qu'à donner un nom de base de donnée et choisissez l'encodage "utf8_general_ci". Enfin préférez MariaDB que MySQL si possible.
 
 
