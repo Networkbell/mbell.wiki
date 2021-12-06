@@ -4,6 +4,8 @@
 
 MBell est un système de gestion de contenu (CMS - content management system) pour propriétaire de stations météos disposant d'une API au format json, leur permettant de diffuser leurs données météorologiques en temps réel sur leur propre hébergement internet.
 
+Exemple de station météo utilisant mbell à cette adresse : http://www.meteobell.com/mbell/index.php
+
 
 # Prérequis
 
