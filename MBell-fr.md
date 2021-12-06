@@ -15,6 +15,8 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 
 NOTE 1 : Si vous ne disposez ni d'hébergement internet et/ou ni de base de données, vous pouvez cependant installer Mbell sur votre ordinateur en local. Suivre dans ce cas la procédure d'installation avec localhost.
 
+NOTE 2 : Une base de donnée est nécessaire depuis la version 2.0 de mbell, mais vous pouvez toutefois télécharger la version précédente, sans base de données, à cette adresse, avec mbell 1.6 : http://www.meteobell.com/mbell.php Attention cette version, bien que parfaitement opérationnelle, ne sera plus mis à jour et ne disposera donc pas des dernières évolutions depuis la version 2.0. Contrairement à la version 2.0, cette version 1.6, plus ancienne, nécessite une inscription obligatoire sur meteobell.com.
+
 
 # Installation
 
@@ -41,6 +43,11 @@ NOTE 2 : les informations de connexions à votre base de données vous sont four
 4. La procédure d'installation se lance automatiquement en vous guidant pas à pas
 
 NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = localhost / Utilisateur = root / Pas besoin de mot de passe / Comme pour l'installation Internet, le nom de la base de données doit être créé au préalable avec PHPMyAdmin (même procédure)
+
+
+# Description Détaillée
+
+(à venir)
 
 
 # Versions (2.0b)
