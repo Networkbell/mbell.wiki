@@ -10,8 +10,10 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 # Prérequis
 
 * Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2) ou connexion USB (weatherlink v2)
-* Disposer d'un hébergement internet (sinon MBell peut s'installer en local - suivre la procédure d'installation avec localhost)
-* Disposer d'1 base de données sur son hébergement internet (sinon MBell peut s'installer avec une bdd en local - suivre la procédure d'installation avec localhost)
+* Disposer d'un hébergement internet
+* Disposer d'1 base de données sur son hébergement internet
+
+NOTE 1 : Si vous ne disposez ni d'hébergement internet et/ou ni de base de données, vous pouvez cependant installer Mbell sur votre ordinateur en local. Suivre dans ce cas la procédure d'installation avec localhost.
 
 
 # Installation
@@ -19,7 +21,7 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 1. Télécharger MBell sur Github (clic sur le bouton vert "Code" -> "Download ZIP")
 2. Dézipper le fichier mbell-main.zip
 
-NOTE : le dossier "mbell-main" obtenus peut être renommé comme bon vous semble.
+NOTE 1 : le dossier "mbell-main" obtenus peut être renommé comme bon vous semble.
 
 
 ## Installation sur Internet
