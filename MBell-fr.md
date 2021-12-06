@@ -47,9 +47,27 @@ NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = 
 
 # Description Détaillée
 
+[PDF - Présentation de MBell](http://www.meteobell.com/mbell/presentation/MBell_presentation.pdf)
+
 ![mbell description](http://www.meteobell.com/mbell/presentation/MBell_description.jpg)
 
-(à venir)
+![mbell technique](http://www.meteobell.com/mbell/presentation/MBell_technique.jpg)
+
+![mbell cas utilisation](http://www.meteobell.com/mbell/presentation/MBell_cas_utilisation.jpg)
+
+![mbell mld](http://www.meteobell.com/mbell/presentation/MBell_mld.jpg)
+
+![mbell zone publique](http://www.meteobell.com/mbell/presentation/MBell_zone_publique.jpg)
+
+![mbell menu](http://www.meteobell.com/mbell/presentation/MBell_menu.jpg)
+
+![mbell zone administration](http://www.meteobell.com/mbell/presentation/MBell_admin.jpg)
+
+![mbell zone options](http://www.meteobell.com/mbell/presentation/MBell_options.jpg)
+
+![mbell zone défauts](http://www.meteobell.com/mbell/presentation/MBell_defaut.jpg)
+
+![mbell zone configuration](http://www.meteobell.com/mbell/presentation/MBell_configuration.jpg)
 
 
 # Versions (2.0b)
