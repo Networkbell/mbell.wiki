@@ -1,4 +1,4 @@
-![mbell intro](http://www.meteobell.com/MBell/presentation/Mbell_intro.png)
+![mbell intro](http://www.meteobell.com/mbell/presentation/Mbell_intro.png)
 
 # Description
 
