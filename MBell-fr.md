@@ -70,6 +70,21 @@ NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = 
 ![mbell zone configuration](http://www.meteobell.com/mbell/presentation/MBell_configuration.jpg)
 
 
+# Installation Simplifiée Pas à Pas
+
+La grande nouveauté de la version 2 de mbell est sa facilité d'installation pour un très grand nombre de configurations et hébergements différents. Terminé par exemple les problèmes des versions 1.0 à 1.6 avec le fichier "htaccess" qui dépendaient de chaque hébergement internet où mbell était installé. À la première utilisation, mbell détecte automatiquement s'il a été déjà installé ou non et si c'est non lance alors la phase d'installation. Elle se déroule en différentes étapes et est très similaire à un CMS très connu : Wordpress. 
+
+1. D'abord on choisit la langue : français ou anglais (vous pourrez rechanger cela par la suite)
+2. On installe ensuite la base de données (bdd) sur votre hébergement (ou en localhost). Vous devrez connaitre l'adresse de connexion de votre bdd, le nom d'utilisateur et le mot de passe utilisé pour se connecter à la bdd et enfin le nom de la bdd où mbell sera installé (vous devrez peut-être au préalable créer la bdd avec PHPMyAdmin si elle n'existe pas encore). Notez que si votre bdd est déjà utilisé, vous pouvez ajouter mbell dessus sans crainte. Ajoutez alors un prefixe de table. Vous pouvez même installer plusieurs mbell sur la même bdd, en changeant simplement le préfixe de table. Par défaut le préfixe de table utilisé est "mb_"
+3. Différents tests ont lieu à cette étape pour créer les 4 tables nécessaires au fonctionnement de mbell sur votre hébergement internet et détecter les erreurs les plus courantes, en vous aidant à les réparer (problème de Chmod par ex). Si tout se passe bien, alors la bdd est installé, vous n'avez alors qu'à valider.
+4. L'étape d'enregistrement de login - mot de passe - adresse mail. Elle sera nécessaire pour vous connecter à la zone d'administration de mbell
+5. Une simple étape de vérification de connexion avec le login - mot de passe que vous venez d'inscrire. 
+6. Choisissez maintenant votre type de station. Différentes informations vous sont alors données en fonction de votre type de station 
+7. Inscription des informations de votre station météos (DID - KEY pour weatherlink v1 / DID - Password - Token pour weatherlink v2)
+8. Si Mbell parvient à se connecter à votre station, alors vous avez un résumé des infos de votre station. 
+
+Mbell est installé. Vous arrivez alors dans la Zone Administration
+
 # Versions (2.0b)
 
 * 2.0 - Initial Release
