@@ -47,7 +47,7 @@ NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = 
 
 # Description Détaillée
 
-(à venir)
+![mbell description](http://www.meteobell.com/MBell/presentation/Mbell_description.png)
 
 
 # Versions (2.0b)
