@@ -85,6 +85,10 @@ La grande nouveauté de la version 2 de mbell est sa facilité d'installation po
 
 Mbell est installé. Vous arrivez alors dans la Zone Administration
 
+# Installation Avancée
+
+La phase d'installation va créer un fichier "admin.php" dans le dossier config. Pour relancer la phase d'installation, il suffit alors de supprimer le fichier admin.php. Notez que si vous utilisez les mêmes préfixes de tables, lors de cette nouvelle installation, toute la bdd sera écrasé (détruite puis recréé pour être exact). **Ne supprimez ou ne modifiez jamais le fichier "admin-backup.php"**. Vous pouvez par contre installer manuellement mbell en **copiant** ce fichier "admin-backup.php" et en renommant cette nouvelle copie "admin.php" puis en remplissant manuellement les informations demandées à l'intérieur de ce nouveau fichier. Tout y est expliqué.
+
 # Versions (2.0b)
 
 * 2.0 - Initial Release
