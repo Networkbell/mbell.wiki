@@ -45,7 +45,7 @@ NOTE 2 : les informations de connexions à votre base de données vous sont four
 NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = localhost / Utilisateur = root / Pas besoin de mot de passe / Comme pour l'installation Internet, le nom de la base de données doit être créé au préalable avec PHPMyAdmin (même procédure)
 
 
-# Description Détaillée
+# Présentation Détaillée
 
 [PDF - Présentation de MBell](http://www.meteobell.com/mbell/presentation/MBell_presentation.pdf)
 
