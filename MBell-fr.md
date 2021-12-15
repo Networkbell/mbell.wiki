@@ -19,7 +19,7 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 
 # Prérequis
 
-* Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2) ou connexion USB (weatherlink v2)
+* Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2), connexion USB (weatherlink v2) ou Weatherlink Live
 * Disposer d'un hébergement internet
 * Disposer d'1 base de données sur son hébergement internet
 
@@ -91,8 +91,8 @@ La grande nouveauté de la version 2 de mbell est sa facilité d'installation po
 3. Différents tests ont lieu à cette étape pour créer les 4 tables nécessaires au fonctionnement de mbell sur votre hébergement internet et détecter les erreurs les plus courantes, en vous aidant à les réparer (problème de Chmod par ex). Si tout se passe bien, alors la bdd est installé, vous n'avez alors qu'à valider.
 4. L'étape d'enregistrement de login - mot de passe - adresse mail. Elle sera nécessaire pour vous connecter à la zone d'administration de mbell
 5. Une simple étape de vérification de connexion avec le login - mot de passe que vous venez d'inscrire.
-6. Choisissez maintenant votre type de station. Différentes informations pour vous aider, vous sont alors données en fonction de votre type de station (weatherlink v1 ou v2 actuellement)
-7. Inscription des informations de votre station météos (DID/KEY pour weatherlink v1 - DID/Password/Token pour weatherlink v2)
+6. Choisissez maintenant votre type de station. Différentes informations pour vous aider, vous sont alors données en fonction de votre type de station (Weatherlink V1, V2 ou Live)
+7. Inscription des informations de votre station météos (DID/KEY pour Weatherlink V1 - DID/Password/Token pour Weatherlink V2 - API_V2_KEY/API_SECRET pour Weatherlink Live)
 8. Si Mbell parvient à se connecter à votre station, alors vous avez un résumé des infos de votre station.
 
 Mbell est installé. Vous arrivez alors dans la Zone Administration
