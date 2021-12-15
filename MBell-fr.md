@@ -111,9 +111,10 @@ Si vous rencontrez un problème avec MBell, avant de m'en informer, allez dans l
 $debug = false;
 
 
-# Versions (2.0b)
+# Versions (2.1)
 
 * 2.0 - Initial Release
 * 2.0a - Fix : Root Link - Change the root link
 * 2.0b - Fix : Github Footer Link - Change the footer link to Github
+* 2.1 - Addon : Compatibility with Weatherlink Live 
 
