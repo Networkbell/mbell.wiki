@@ -105,6 +105,12 @@ La phase d'installation va créer un fichier "**admin.php**" dans le dossier con
 **Ne supprimez ou ne modifiez jamais le fichier "admin-backup.php"**. Vous pouvez par contre installer manuellement mbell en **copiant** ce fichier "admin-backup.php" et en renommant cette nouvelle copie "admin.php" puis en remplissant manuellement les informations demandées à l'intérieur de ce nouveau fichier. Tout est expliqué à l'intérieur du fichier pour vous aider à installer manuellement mbell. 
 
 
+# Debug
+
+Si vous rencontrez un problème avec MBell, avant de m'en informer, allez dans le fichier "admin.php" du dossier "config" et activez la fonction de débogage en mettant "true" à la place de "false" à la ligne :
+$debug = false;
+
+
 # Versions (2.0b)
 
 * 2.0 - Initial Release
