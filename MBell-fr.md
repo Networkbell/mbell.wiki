@@ -64,7 +64,7 @@ Enfin, allez dans votre base de données précédentes avec phpmpyadmin et suppr
 
 [PDF - Présentation de MBell](http://www.meteobell.com/mbell/presentation/MBell_presentation.pdf)
 
-![mbell description](http://www.meteobell.com/mbell/presentation/MBell_description.jpg)
+[mbell description](http://www.meteobell.com/mbell/presentation/MBell_description.jpg)
 
 ![mbell technique](http://www.meteobell.com/mbell/presentation/MBell_technique.jpg)
 
