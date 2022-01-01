@@ -54,6 +54,11 @@ NOTE 2 : les informations de connexions à votre base de données vous sont four
 
 NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = localhost / Utilisateur = root / Pas besoin de mot de passe / Comme pour l'installation Internet, le nom de la base de données doit être créé au préalable avec PHPMyAdmin (même procédure)
 
+# Re-Installation et Mis-à-Jour
+
+Lorsque vous voulez réinstaller Mbell ou le mettre à jour suite à une nouvelle version, pensez à supprimer au préalable le fichier "admin.php" dans le dossier config. Il est préférable de supprimer l'intégralité des fichiers, puis de réinstaller mbell, plutôt que de copier et de se contenter d'écraser les nouveaux fichiers.
+
+Enfin, allez dans votre base de données précédentes avec phpmpyadmin et supprimez les tables mb_config et mb_tab. Vous pouvez supprimer mb_user, mb_station et mb_data si vous voulez, mais ce n'est pas nécéssaire. Notez que si vous avez activé le cron et supprimez mb_data vous perdrez tout l'historique de vos données météos, ce n'est donc pas recommandé.
 
 # Présentation Détaillée
 
