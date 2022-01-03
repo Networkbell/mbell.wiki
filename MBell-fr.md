@@ -60,7 +60,7 @@ NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = 
 
 Si vous souhaitez mettre à jour Mbell dans une version plus récente, il vous suffit d'écraser les nouveaux fichiers dans les anciens. Mbell détectera alors automatiquement qu'il doit être mis à jour et lancera une procédure d'installation simplifié sans toucher à votre bdd. Vos tables ne seront pas supprimés, mais seront mises à jour selon les besoins de la version que vous installez. Vous ne perdez donc aucune info.
 
-Si un problème quelconque arrive, ou que vous rencontrez un message d'erreur suite à une mise à jour, il est parfois préférable de faire une ré-installation complète. Mbell détectera également si vous vous trompez en faisant une mise à jour avec une version plus ancienne, auquel cas il faudra faire une réinstallation complète.
+NOTE 1 : Si un problème quelconque arrive, ou que vous rencontrez un message d'erreur suite à une mise à jour, il est parfois préférable de faire une ré-installation complète. Mbell détectera également si vous vous trompez en faisant une mise à jour avec une version plus ancienne, auquel cas il faudra faire une réinstallation complète.
 
 ## Re-Installation
 
@@ -124,7 +124,7 @@ Il vous suffit d'installer plusieurs mbell avec des préfixes de tables différe
 2. un autre mbell à l'adresse suivante http://www.votre-nom-de-domaine/station-2/mbell/ avec comme préfixe de table mb2_
 etc...
 
-Notez que vous pouvez aussi faire cela avec une seule station météo et des mbell avec plusieurs configurations, langues, design etc différentes.
+NOTE 1 : Vous pouvez aussi faire cela avec une seule station météo et des mbell avec plusieurs configurations, langues, design etc différentes.
 
 
 # Debug
