@@ -16,10 +16,12 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 6. Des millions de possibilités de configurations différents rendant chaque mbell unique (2 langues, 4 designs, 3 couleurs, avec ou sans icônes, un affichage jour-nuit, affichage de 1 à 10 lignes et chaque case peut afficher une donnée différente)
 7. Mbell est un projet open source creative commons, avec un code source propre et clair, vous pouvez donc vous en servir comme brique de base pour coder votre propre affichage personnalisé sur votre site internet. Changez les couleurs, le design, tout ce que vous voulez.
 8. Vous pouvez installer plusieurs mbell avec chacun des paramètres et affichages différents, en ne vous servant que d'1 seul bdd. Un mbell tout en anglais avec unités anglaise et un autre mbell en français. Un mbell sur 1 ligne pour la page d'accueil et un autre ailleurs plus complet. Tout est possible.
+9. Nouveautée 2.1 : Mbell est maintenant compatible avec Weatherlink Live (version gratuite).
+10. Nouveauté 2.2 : Mbell propose un système de cronjob simple d'utilisation pour sauvegarder vos données météos dans votre propre bdd
 
 # Prérequis
 
-* Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2), connexion USB (weatherlink v2) ou Weatherlink Live
+* Disposer d'une station météo de la marque Davis Instruments avec datalogger IP (weatherlink v1 et v2), connexion USB (weatherlink v2) ou Weatherlink Live (version gratuite)
 * Disposer d'un hébergement internet
 * Disposer d'1 base de données sur son hébergement internet
 
@@ -54,17 +56,21 @@ NOTE 2 : les informations de connexions à votre base de données vous sont four
 
 NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = localhost / Utilisateur = root / Pas besoin de mot de passe / Comme pour l'installation Internet, le nom de la base de données doit être créé au préalable avec PHPMyAdmin (même procédure)
 
-# Re-Installation et Mis-à-Jour
+## Mis à Jour dans une Version Plus Récente
 
-Lorsque vous voulez réinstaller Mbell ou le mettre à jour suite à une nouvelle version, pensez à supprimer au préalable le fichier "admin.php" dans le dossier config. Il est préférable de supprimer l'intégralité des fichiers, puis de réinstaller mbell, plutôt que de copier et de se contenter d'écraser les nouveaux fichiers.
+Si vous souhaitez mettre à jour Mbell dans une version plus récente, il vous suffit d'écraser les nouveaux fichiers dans les anciens. Mbell détectera alors automatiquement qu'il doit être mis à jour et lancera une procédure d'installation simplifié sans toucher à votre bdd. Vos tables ne seront pas supprimés, mais seront mises à jour selon les besoins de la version que vous installez. Vous ne perdez donc aucune info.
 
-Enfin, allez dans votre base de données précédentes avec phpmpyadmin et supprimez les tables mb_config et mb_tab. Vous pouvez supprimer mb_user, mb_station et mb_data si vous voulez, mais ce n'est pas nécéssaire. Notez que si vous avez activé le cron et supprimez mb_data vous perdrez tout l'historique de vos données météos, ce n'est donc pas recommandé.
+Si un problème quelconque arrive, ou que vous rencontrez un message d'erreur suite à une mise à jour, il est parfois préférable de faire une ré-installation complète. Mbell détectera également si vous vous trompez en faisant une mise à jour avec une version plus ancienne, auquel cas il faudra faire une réinstallation complète.
+
+## Re-Installation
+
+Si vous souhaitez réinstaller Mbell dans la même version, vous pouvez soit supprimer le fichier admin.php dans le dossier config, soit changer `$installed = 'yes';` dans le fichier admin.php par 'no'. Cela relancera la procédure d'installation depuis le début. Attention, cela supprimera avant de les recréer aussi vos tables dans votre base de données (sauf mb_data). La table de vos données météos (créés avec le cronjob) n'est en revanche pas touché. La seule façon de supprimer mb_data est de le faire manuellement avec PhpMyAdmin, ceci afin de ne pas perdre vos données météos.
 
 # Présentation Détaillée
 
-[PDF - Présentation de MBell](http://www.meteobell.com/mbell/presentation/MBell_presentation.pdf)
+![PDF - Présentation de Mbell](http://www.meteobell.com/mbell/presentation/MBell_presentation.pdf)
 
-[mbell description](http://www.meteobell.com/mbell/presentation/MBell_description.jpg)
+![mbell description](http://www.meteobell.com/mbell/presentation/MBell_description.jpg)
 
 ![mbell technique](http://www.meteobell.com/mbell/presentation/MBell_technique.jpg)
 
@@ -89,7 +95,6 @@ Enfin, allez dans votre base de données précédentes avec phpmpyadmin et suppr
 
 La grande nouveauté de la version 2 de mbell est sa facilité d'installation pour un très grand nombre de configurations et hébergements différents. Terminé par exemple les problèmes des versions 1.0 à 1.6 avec le fichier "htaccess" qui dépendaient de chaque hébergement internet où mbell était installé. À la première utilisation, mbell détecte automatiquement s'il n'est pas installé. Dans ce cas, il lance la phase d'installation. Elle se déroule en différentes étapes et est très similaire à un CMS très connu : Wordpress.
 
- 
 
 1. D'abord on choisit la langue : français ou anglais (vous pourrez rechanger cela par la suite)
 2. On installe ensuite la base de données (bdd) sur votre hébergement (ou en localhost). Vous devrez connaitre l'adresse de connexion de votre bdd, le nom d'utilisateur et le mot de passe utilisé pour se connecter à la bdd et enfin le nom de la bdd où mbell sera installé (vous devrez peut-être au préalable créer la bdd avec PHPMyAdmin si elle n'existe pas encore). Notez que si votre bdd est déjà utilisé, vous pouvez ajouter mbell dessus sans crainte. Ajoutez alors un prefixe de table. Vous pouvez même installer plusieurs mbell sur la même bdd, en changeant simplement le préfixe de table. Par défaut le préfixe de table utilisé est "mb_"
@@ -110,6 +115,18 @@ La phase d'installation va créer un fichier "**admin.php**" dans le dossier con
 **Ne supprimez ou ne modifiez jamais le fichier "admin-backup.php"**. Vous pouvez par contre installer manuellement mbell en **copiant** ce fichier "admin-backup.php" et en renommant cette nouvelle copie "admin.php" puis en remplissant manuellement les informations demandées à l'intérieur de ce nouveau fichier. Tout est expliqué à l'intérieur du fichier pour vous aider à installer manuellement mbell. 
 
 
+# Plusieurs Stations Météos / Mbell
+
+Si vous disposez de plusieurs stations météos, avecun chacune une API différente et voulez avoir un mbell pour chacun d'eux sur le même hébegerment internet c'est tout à fait possible. Vous n'avez même pas besoin d'avoir plusieurs base de données pour cela. 
+
+Il vous suffit d'installer plusieurs mbell avec des préfixes de tables différents. Exemple :  
+1. un mbell à l'adresse suivante http://www.votre-nom-de-domaine/station-1/mbell/ avec comme préfixe de table mb1_
+2. un autre mbell à l'adresse suivante http://www.votre-nom-de-domaine/station-2/mbell/ avec comme préfixe de table mb2_
+etc...
+
+Notez que vous pouvez aussi faire cela avec une seule station météo et des mbell avec plusieurs configurations, langues, design etc différentes.
+
+
 # Debug
 
 Si vous rencontrez un problème avec MBell, avant de m'en informer, allez dans le fichier "admin.php" du dossier "config" et activez la fonction de débogage en mettant "true" à la place de "false" à la ligne :
@@ -120,16 +137,17 @@ $debug = false;
 
 * 2.0 (-0.55) - Initial Release
 * 2.1 (-0.58) - Addon : Weatherlink Live
+* 2.2 (-0.63) - Addon : Cron Weather Backup
 
 
-**Version actuelle = Publique 2.1** (Développement -0.58)
+**Version actuelle = Publique 2.2** (Développement -0.63)
 
 
 # Problèmes connus
 
 ## Général :
 
-* bug introduit avec la version 2.1 : si vous ajoutez une station dans "Changer Station" un message d'erreur PHP a lieu, mais la station est bien ajoutée (sera réparé dans la prochaine version)
+* la mise à jour de mbell peut échouer si vous écraser mbell avec des nouveaux fichiers sans avoir supprimé admin.php avant (réparé en version 2.3)
 
 ## Avec Weatherlink Live :
 
@@ -140,6 +158,3 @@ $debug = false;
  3. Station Météo Auxiliaire Humectation du Feuillage / Température & Humidité du Sol (6345)
 
 * L'API Weatherlink Live en gratuite est très basique et possède beaucoup moins d'informations proposées qu'auparavant, je ne peux donc afficher toutes les informations que Mbell propose avec les API précédentes, le template Mbell a été donc allégé en conséquence.
-* Un bug provenant de weatherlink lui-même rend aléatoire la génération de leur API et provoque alors des bugs sur certaines stations. (une méthode pour contourner ce problème, sera effective dans la prochaine version)
-
-
