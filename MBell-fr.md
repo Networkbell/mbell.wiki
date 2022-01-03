@@ -148,6 +148,7 @@ $debug = false;
 ## Général :
 
 * la mise à jour de mbell peut échouer si vous écraser mbell avec des nouveaux fichiers sans avoir supprimé admin.php avant (réparé en version 2.3)
+* le système de cronjob introduit en 2.2 est très/trop sensible aux désactivations serveurs, il se désactive donc souvent si votre hébergement est un peu trop instable et doit être relancé manuellement (réparé dans une future version)
 
 ## Avec Weatherlink Live :
 
