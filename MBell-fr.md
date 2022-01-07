@@ -60,11 +60,13 @@ NOTE 1 : La base de données en local doit avoir comme propriétés : Adresse = 
 
 Si vous souhaitez mettre à jour Mbell dans une version plus récente, plus besoin de réinstaller (depuis version 2.3), il vous suffit d'écraser les nouveaux fichiers dans les anciens. Mbell détectera alors automatiquement qu'il doit être mis à jour et lancera une procédure d'installation simplifié sans toucher à votre bdd. Vos tables ne seront pas supprimés, mais seront mises à jour selon les besoins de la version que vous installez. Vous ne perdez donc aucune info.
 
-NOTE 1 : Si un problème quelconque arrive, ou que vous rencontrez un message d'erreur suite à une mise à jour ou installation, il est parfois préférable de faire une ré-installation complète (un fichier mal copié ou une écriture serveur qui s'est mal effectué pendant l'installation, ça peut arriver). Mbell détectera également si vous vous trompez en faisant une mise à jour avec une version plus ancienne, auquel cas il faudra faire une réinstallation complète.
+A partir de la version 2.3 installée, vous n'aurez pour les prochaines mises à jours, quand elles seront prêtes, plus besoin de le faire manuellement comme avant via Github. Mbell détecte maintenant automatiquement s'il a besoin d'être mis à jour et vous n'avez qu'à appuyer sur le bouton de Mis à Jour alors disponible pour patcher automatiquement mbell dans la dernière version dispoinible. 
+
+NOTE 1 : Si un problème quelconque arrive, ou que vous rencontrez un message d'erreur suite à une mise à jour ou installation, il est parfois préférable cependant de faire une ré-installation complète (un fichier mal copié ou une écriture serveur qui s'est mal effectué pendant l'installation, ça peut arriver). Mbell détectera également si vous vous trompez en faisant une mise à jour avec une version plus ancienne, auquel cas il faudra faire une réinstallation complète.
 
 ## Re-Installation
 
-Si vous souhaitez réinstaller Mbell dans la même version, vous pouvez soit supprimer le fichier admin.php dans le dossier config, soit changer `$installed = 'yes';` dans le fichier admin.php par 'no'. Cela relancera la procédure d'installation depuis le début. Attention, cela supprimera avant de les recréer aussi vos tables dans votre base de données (sauf mb_data). La table de vos données météos (créés avec le cronjob) n'est en revanche pas touché. La seule façon de supprimer mb_data est de le faire manuellement avec PhpMyAdmin, ceci afin de ne pas perdre vos données météos.
+Si vous souhaitez réinstaller Mbell dans la même version, vous pouvez soit supprimer le fichier admin.php dans le dossier config, soit changer `$installed = 'yes';` dans le fichier admin.php par 'no'. Cela relancera la procédure d'installation depuis le début. Attention, cela supprimera avant de les recréer aussi vos tables dans votre base de données (sauf mb_data). La table de vos données météos (créés avec le cronjob) n'est en revanche pas touché. La seule façon de supprimer mb_data est de le faire manuellement avec PhpMyAdmin, ceci afin de ne pas perdre vos données météos-climatos.
 
 # Présentation Détaillée
 
@@ -138,16 +140,16 @@ $debug = false;
 * 2.0 (-0.55) - Initial Release
 * 2.1 (-0.58) - Addon : Weatherlink Live
 * 2.2 (-0.63) - Addon : Cron Weather Backup
+* 2.3 (-0.65) - Addon : Auto Update System
 
 
-**Version actuelle = Publique 2.2** (Développement -0.63)
+**Version actuelle = Publique 2.3** (Développement -0.65)
 
 
 # Problèmes connus
 
 ## Général :
 
-* la mise à jour de mbell peut échouer si vous écraser mbell avec des nouveaux fichiers sans avoir supprimé admin.php avant (réparé en version 2.3)
 * le système de cronjob introduit en 2.2 est très/trop sensible aux désactivations serveurs, il se désactive donc souvent si votre hébergement est un peu trop instable et doit être relancé manuellement (réparé dans une future version)
 
 ## Avec Weatherlink Live :
