@@ -151,6 +151,8 @@ $debug = false;
 ## Général :
 
 * le système de cronjob introduit en 2.2 est très/trop sensible aux désactivations serveurs, il se désactive donc souvent si votre hébergement est un peu trop instable et doit être relancé manuellement (réparé dans une future version)
+* bug introduit en version 2.1 : ni la zone Configuration, ni l'affiche de la zone Home ne fonctionne, dès lors que la case "Cumul de Pluie" est choisi en même temps que la zone Précipitation Mensuelle ou Annuelle et provoque une Erreur PHP Fatal = bug sur le switch Cumul de Pluie <-> Précipitation du Jour (réparé dans la prochaine version)
+
 
 ## Avec Weatherlink Live :
 
@@ -161,3 +163,9 @@ $debug = false;
  3. Station Météo Auxiliaire Humectation du Feuillage / Température & Humidité du Sol (6345)
 
 * L'API Weatherlink Live en gratuite est très basique et possède beaucoup moins d'informations proposées qu'auparavant, je ne peux donc afficher toutes les informations que Mbell propose avec les API précédentes, le template Mbell a été donc allégé en conséquence.
+
+## Anciens Bugs réparés : 
+
+* bug introduit en version 2.1 : si vous ajoutez une station dans "Changer Station" un message d'erreur PHP a lieu, mais la station est bien ajouté : **réparé en 2.2**
+* Un bug provenant de weatherlink lui-même rend aléatoire la génération de leur API et provoque alors des bugs sur certaines stations : **réparé en 2.2** 
+* une maj de mbell sans supprimer le fichier admin.php (écrasement des anciens fichiers) rend la nouvelle installation impossible : **réparé en 2.3**
