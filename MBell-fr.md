@@ -154,7 +154,7 @@ $debug = false;
 
 ## général
 
-* bug introduit en 2.3 : si vous ne disposez pas de l'extension CURL sur votre hébergement, il est possible que vous ne puissez pas patcher automatiquement Mbell dans le version suivante. Vous devez alors passer par Github pour patcher mbell : réparé en 2.4 (mais ne sera visible que quand la version 2.5 sera disponible)
+* bug introduit en 2.3 : si vous ne disposez pas de l'extension CURL sur votre hébergement, il est possible que vous ne puissez pas patcher automatiquement Mbell dans la version suivante. Vous devez alors passer par Github pour patcher mbell : réparé en 2.4 (mais ne sera visible que quand la version 2.5 sera disponible)
 
 ## Avec Weatherlink Live et Weewx :
 
