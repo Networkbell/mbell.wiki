@@ -8,16 +8,19 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 
 # Quel est l'intérêt de MBell ? Pourquoi l'utiliser ?
 
-1. Contrairement à beaucoup d'autres services et au site weatherlink.com lui-même, mbell vous permet de consulter vos données météos directement depuis votre propre site internet, donc à l'adresse web de votre choix. Ce sont vos données météos sur votre propre page web, pas celle d'un autre.
-2. Mbell est responsive, c'est-à-dire qu'il est totalement optimisé et orienté mobile
-3. En un simple clic, tout est traduit en anglais-français et toutes les unités sont convertis en km/h-mph °C/°F mm/in hPa/inHg. Vous pouvez même forcer l'affichage par défaut avec ces paramètres pour vos utilisateurs. A vous de décider.
-4. Mbell va plus loin que les données proposées par Weatherlink : phases de la lune / calcul de l'évapotranspiration même sans capteur solaire - détection réel de l'ensoleillement/nuageux en fonction de votre capteur et de la position du soleil calculé en direct - détection du brouillard, brume, risque de neige, verglas... en fonction des valeurs de station
-5. Toutes les données disponibles de votre station, même maximum/minimum journalier-mensuel-annuel sont visualisables en 1 seul affichage sans besoin de scroller : optimisation de l'affichage et un affichage couleur dynamique est possible pour visualiser les données en 1 coup d'oeil
-6. Des millions de possibilités de configurations différents rendant chaque mbell unique (2 langues, 4 designs, 3 couleurs, avec ou sans icônes, un affichage jour-nuit, affichage de 1 à 10 lignes et chaque case peut afficher une donnée différente)
-7. Mbell est un projet open source creative commons, avec un code source propre et clair, vous pouvez donc vous en servir comme brique de base pour coder votre propre affichage personnalisé sur votre site internet. Changez les couleurs, le design, tout ce que vous voulez.
-8. Vous pouvez installer plusieurs mbell avec chacun des paramètres et affichages différents, en ne vous servant que d'1 seul bdd. Un mbell tout en anglais avec unités anglaise et un autre mbell en français. Un mbell sur 1 ligne pour la page d'accueil et un autre ailleurs plus complet. Tout est possible.
-9. Nouveautée 2.1 : Mbell est maintenant compatible avec Weatherlink Live (version gratuite).
-10. Nouveauté 2.2 : Mbell propose un système de cronjob simple d'utilisation pour sauvegarder vos données météos dans votre propre bdd
+1. Mbell vous permet de consulter les données météos en temps réel de votre station météo
+2. Contrairement à beaucoup d'autres services (et au site weatherlink.com lui-même), mbell s'installe directement sur votre propre site internet, donc à l'adresse web de votre choix. Ce sont vos données météos sur votre propre page web, pas celle d'un autre. Il n'y a aucun transit vers un site tierce extérieur, hormis le votre.
+3. Mbell est responsive, c'est-à-dire qu'il est totalement optimisé et orienté mobile. Idéal pour consulter rapidement ses données météos sur portable.
+4. En un simple clic, tout est traduit en anglais-français et toutes les unités sont convertis en km/h-mph °C/°F mm/in hPa/inHg. Vous pouvez même forcer l'affichage par défaut avec ces paramètres pour vos utilisateurs. A vous de décider.
+5. Mbell va plus loin que les données proposées par Weatherlink : phases de la lune / calcul de l'évapotranspiration même sans capteur solaire - détection réel de l'ensoleillement/nuageux en fonction de votre capteur et de la position du soleil calculé en direct - détection du brouillard, brume, risque de neige, verglas... en fonction des valeurs de station
+6. Toutes les données disponibles de votre station, même maximum/minimum journalier-mensuel-annuel sont visualisables en 1 seul affichage sans besoin de scroller : optimisation de l'affichage et un affichage couleur dynamique est possible pour visualiser les données en 1 coup d'oeil
+7. Des millions de possibilités de configurations différents rendant chaque mbell unique (2 langues, 4 designs, 3 couleurs, avec ou sans icônes, un affichage jour-nuit, affichage de 1 à 10 lignes et chaque case peut afficher une donnée différente)
+8. Mbell est un projet open source creative commons, avec un code source propre et clair, vous pouvez donc vous en servir comme brique de base pour coder votre propre affichage personnalisé sur votre site internet. Changez les couleurs, le design, tout ce que vous voulez.
+9. Vous pouvez installer plusieurs mbell avec chacun des paramètres et affichages différents, en ne vous servant que d'1 seul bdd. Un mbell tout en anglais avec unités anglaise et un autre mbell en français. Un mbell sur 1 ligne pour la page d'accueil et un autre ailleurs plus complet. Tout est possible.
+10. Nouveautée 2.1 : Mbell est maintenant compatible avec Weatherlink Live (version gratuite).
+11. Nouveauté 2.2 : Mbell vous permet de sauvegarder vos données météos dans votre propre bdd pour réaliser des données climatiques (système de cronjob)
+12. Nouveauté 2.3 : Mbell se met à jour automatiquement
+13. Nouveauté 2.4 : Mbell est maintenant compatible avec Weewx
 
 # Prérequis
 
@@ -104,7 +107,7 @@ La grande nouveauté de la version 2 de mbell est sa facilité d'installation po
 4. L'étape d'enregistrement de login - mot de passe - adresse mail. Elle sera nécessaire pour vous connecter à la zone d'administration de mbell
 5. Une simple étape de vérification de connexion avec le login - mot de passe que vous venez d'inscrire.
 6. Choisissez maintenant votre type de station. Différentes informations pour vous aider, vous sont alors données en fonction de votre type de station (Weatherlink V1, V2 ou Live)
-7. Inscription des informations de votre station météos (DID/KEY pour Weatherlink V1 - DID/Password/Token pour Weatherlink V2 - API_V2_KEY/API_SECRET pour Weatherlink Live)
+7. Inscription des informations de votre station météos (DID/KEY = Weatherlink V1 | DID/Password/Token = Weatherlink V2 | API_V2_KEY/API_SECRET = Weatherlink Live | URL_API/ID_USER/KEY/SIGNATURE = Weewx)
 8. Si Mbell parvient à se connecter à votre station, alors vous avez un résumé des infos de votre station.
 
 Mbell est installé. Vous arrivez alors dans la Zone Administration
