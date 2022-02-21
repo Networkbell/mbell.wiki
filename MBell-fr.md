@@ -17,10 +17,11 @@ Exemple de station météo utilisant mbell à cette adresse : http://www.meteobe
 7. Des millions de possibilités de configurations différents rendant chaque mbell unique (2 langues, 4 designs, 3 couleurs, avec ou sans icônes, un affichage jour-nuit, affichage de 1 à 10 lignes et chaque case peut afficher une donnée différente)
 8. Mbell est un projet open source creative commons, avec un code source propre et clair, vous pouvez donc vous en servir comme brique de base pour coder votre propre affichage personnalisé sur votre site internet. Changez les couleurs, le design, tout ce que vous voulez.
 9. Vous pouvez installer plusieurs mbell avec chacun des paramètres et affichages différents, en ne vous servant que d'1 seul bdd. Un mbell tout en anglais avec unités anglaise et un autre mbell en français. Un mbell sur 1 ligne pour la page d'accueil et un autre ailleurs plus complet. Tout est possible.
-10. Nouveautée 2.1 : Mbell est maintenant compatible avec Weatherlink Live (version gratuite).
+10. Nouveauté 2.1 : Mbell est maintenant compatible avec Weatherlink Live (version gratuite).
 11. Nouveauté 2.2 : Mbell vous permet de sauvegarder vos données météos dans votre propre bdd pour réaliser des données climatiques (système de cronjob)
 12. Nouveauté 2.3 : Mbell se met à jour automatiquement
 13. Nouveauté 2.4 : Mbell est maintenant compatible avec Weewx
+14. Nouveauté 2.5 : Mbell prend en compte avec Weatherlink Live la possibilité d'avoir plusieurs stations et plusieurs capteurs identiques par station
 
 # Prérequis
 
